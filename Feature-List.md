@@ -6,6 +6,8 @@
 
 ## 2. New account creation, login, and guest/demo login (2 days)
 * Users can sign up, sign in, log out
+* Users can use demo login to try out the site
+* Users must be logged in or logged out for certain features 
 
 ## 3. Profiles
 
