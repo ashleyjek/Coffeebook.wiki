@@ -7,3 +7,6 @@ Welcome to the fb-clone wiki!
 
 * [Feature List](Feature-List)
 * [Database Schema](Database-Schema)
+* [Sample State](Sample-State)
+* [Frontend Routes and Components]
+* [Backend Routes](Backend-Routes
