@@ -11,6 +11,7 @@
                 birthday: '1994-05-26',
                 gender: 'female'
        },
+
        posts: {
              1:{
                 id: 1,
@@ -26,7 +27,6 @@
         },
 
        comments: {
-
             1:{
                 id: 1,
                 authorId: 1,
