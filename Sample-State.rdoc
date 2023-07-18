@@ -1,6 +1,6 @@
 ### Sample State 
 
-{
+entities: {
        users: {
              1:{
                 id: 1,
@@ -10,14 +10,14 @@
                 aboutMe: 'bio',
                 birthday: '1994-05-26',
                 gender: 'female'
+                },
        },
-
        posts: {
              1:{
                 id: 1,
                 authorId: 1,
                 body: 'sample text'
-            },
+                },
 
             2:{
                 id: 2,
@@ -34,7 +34,6 @@
                 parentCommentId: undefined,
                 body: 'sample text'
             },
-
             2:{
                 id: 2,
                 authorId: 2,
