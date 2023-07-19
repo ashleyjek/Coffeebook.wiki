@@ -2,32 +2,30 @@
 
 * `/` 
   * `Splash Page`
-   * Logged Out?
-    * `/login` 
-      * `SessionForm`
-     * `/signup`
-      * `SessionForm`
-    * Logged In?
-     * `NavBar`
-     * `PostsIndex`
-      * `/posts/new` 
-       * `PostForm`
-     * `CommentsIndex`
-      * `/comments/new` 
-      * `CommentForm`
-     * `FriendsIndex`
+    * `If Logged Out`
+       * `/login` 
+         * `SessionForm`
+      * `/signup`
+        * `SessionForm`
+    * `If Logged In`
+      * `NavBar`
+      * `PostsIndex`
+        * `/posts/new` 
+        * `PostForm`
+      * `CommentsIndex`
+        * `/comments/new` 
+        * `CommentForm`
+      * `FriendsIndex`
 
- * `/users/:Id`
+ * `/users/:userId`
    * `UserShowPage` 
     * `PostsIndex`
-      * `/posts/new` 
+       * `/posts/new` 
        * `PostForm`
      * `CommentsIndex`
-      * `/comments/new` 
-      *  `CommentForm`
-    * `FriendsIndex`
-
-&nbsp;&nbsp;&nbsp;hello
+       * `/comments/new` 
+       *  `CommentForm`
+     * `FriendsIndex`
 
 
 
