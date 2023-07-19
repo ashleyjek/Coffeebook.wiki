@@ -1,31 +1,33 @@
-### Frontend Routes and Components
+* ### Frontend Routes and Components
 
 * `/` 
   * `Splash Page`
    * Logged Out?
     * `/login` 
-     * `SessionForm`
-    * `/signup`
-     * `SessionForm`
-   * Logged In?
-    * `NavBar`
-    * `PostsIndex`
-     * `/posts/new` (Create Post)
-      * `PostForm`
-    * `CommentsIndex`
-     * `/comments/new` (Create Comment)
+      * `SessionForm`
+     * `/signup`
+      * `SessionForm`
+    * Logged In?
+     * `NavBar`
+     * `PostsIndex`
+      * `/posts/new` 
+       * `PostForm`
+     * `CommentsIndex`
+      * `/comments/new` 
       * `CommentForm`
+     * `FriendsIndex`
+
+ * `/users/:Id`
+   * `UserShowPage` 
+    * `PostsIndex`
+      * `/posts/new` 
+       * `PostForm`
+     * `CommentsIndex`
+      * `/comments/new` 
+      *  `CommentForm`
     * `FriendsIndex`
 
-* `/users/:Id`
-  * `UserShowPage` (Profile)
-   * `PostsIndex`
-     * `/posts/new` (Create Post)
-      * `PostForm`
-    * `CommentsIndex`
-     * `/comments/new` (Create Comment)
-      * `CommentForm`
-   * `FriendsIndex`
+&nbsp;&nbsp;&nbsp;hello
 
 
 
