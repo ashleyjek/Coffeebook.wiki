@@ -15,6 +15,12 @@
 | `created_at`      | datetime  | not null                 |
 | `updated_at`      | datetime  | not null                 |
 
+* indexed on: email
+* indexed on: session_token
+* has_may: posts
+* has_many: comments
+* has_many: friends
+
 ## Posts
 
 | column name  | data type | details                        |
@@ -25,6 +31,9 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 
+* foreign key: author_id 
+* belongs_to: user
+* has_many: comments
 
 ## Comments 
 
@@ -33,7 +42,24 @@
 | `id`                | integer   | not null, primary key          |
 | `author_id`         | integer   | not null, indexed, foreign key |
 | `post_id`           | integer   | not null, indexed, foreign key |
-| `parent_comment_id` | integer   | not null, indexed, foreign key |
 | `body`              | text      | not null                       |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
+
+* foreign_key: author_id
+* belongs_to: user
+* belongs_to: post
+
+## Friends
+
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `user_id`    | integer   | not null, indexed, foreign key |
+| `friend_id`  | integer   | not null, indexed, foreign key |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+
+* foreign_key: user_id
+* belongs_to: user
+
