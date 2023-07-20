@@ -11,7 +11,6 @@
 * `DELETE /api/session` - log out
 
 ### `comments`
-* `GET /api/comments` retrieve all comments
 * `POST /api/comments` create a comment
 * `PATCH /api/comments/:comment_id` update a comment
 * `DELETE /api/comments/:comment_id` delete a comment
@@ -21,3 +20,7 @@
 * `POST /api/posts` create a post
 * `PATCH /api/posts/:post_id` update a post
 * `DELETE /api/posts/:post_id` delete a post
+
+### `friends` 
+* `POST /api/friends/new` add a friend
+* `DELETE /api/friends/:friend_id` remove a friend
