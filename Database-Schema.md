@@ -9,7 +9,6 @@
 | `first name`      | string    | not null                 |
 | `last name`       | string    | not null                 |
 | `birthday`        | date      | not null                 |
-| `gender`          | string    | not null                 |
 | `password_digest` | string    | not null                 |
 | `session_token`   | string    | not null indexed, unique |
 | `created_at`      | datetime  | not null                 |
