@@ -1,9 +1,9 @@
 Welcome to the CoffeeBreak wiki!
 
 
-# FbClone Design Documents
+# CoffeeBreak Design Documents
 
-[FbClone Live]()
+[CoffeeBreak Live]()
 
 * [Feature List](Feature-List)
 * [Database Schema](Database-Schema)
