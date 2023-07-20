@@ -42,6 +42,17 @@
                 body: 'sample text'
             }
         }
+    },
+    session: { currentUserId: 1 },
+    errors: {
+        login: ["Invalid email or password."],
+        create: ["Email has already been taken."],
+        post: ["Missing body"],
+        comment: ["Missing body"]
+    },
+    ui: {
+        loading: true/false
     }
 }
+
 ```
