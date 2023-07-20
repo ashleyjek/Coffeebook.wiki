@@ -1,4 +1,4 @@
-Welcome to the fb-clone wiki!
+Welcome to the CoffeeBreak wiki!
 
 
 # FbClone Design Documents
