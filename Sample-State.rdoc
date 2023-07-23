@@ -7,7 +7,6 @@
                 email: "email@email.com",
                 firstName: 'test',
                 lastName: 'test',
-                aboutMe: 'bio',
                 birthday: '1994-05-26',
                 gender: 'female'
             }
