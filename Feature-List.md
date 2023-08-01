@@ -9,14 +9,14 @@
 * Users can use demo login to try out the site.
 * Users must be logged in to access website and view profiles.
 
-## 3. Posts (1 day)
+## 3. Posts (2 days)
 * Users can create, edit, delete their own posts.
 
-## 4. Comments (1 day)
+## 4. Comments (2 days)
 * Users can add comments to posts.
 * Users can edit or delete their own comments.
 
-## 5. Profiles (2 days)
+## 5. Profiles (1 day)
 * Users can create a profile that displays basic info, posts, and friends list.
 * Users can edit their profile.
 
@@ -24,7 +24,7 @@
 * Users can add or remove friends.
 * Adding a friend will also add the requestor to the other profile's friends list.
 
-## 7. Newsfeed (2 days)
+## 7. Newsfeed (1 day)
 * Users can view posts made by their friends sorted by time descending.
 * Users can comment or click on other users' icons to visit profiles.
 
