@@ -31,6 +31,6 @@
 * `DELETE /api/friendship/:friendship_id` delete a friendship
 
 ### `likes`
-* `GET /api/likes` display all likes
+* `GET /api/likes` retrieve all likes
 * `POST /api/likes/new` create a like
 * `DELETE /api/likes/:like_id` remove a like 
