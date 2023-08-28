@@ -2,56 +2,85 @@
 {
    entities: {
         users: {
-            1: {
-                id: 1, 
-                email: "email@email.com",
-                firstName: 'test',
-                lastName: 'test',
-                birthday: '1994-05-26',
-                gender: 'female'
-            }
+                1: {
+                   id: 1, 
+                   email: "email@email.com",
+                   firstName: 'first-name',
+                   lastName: 'last-name',
+                   birthday: 'YYYY-MM-DD',
+                   gender: 'gender',
+                   bio: 'my-bio',
+                   avatarSrc: 'img-source-url',
+                   coverSrc: 'img-source-url'
+                }
         },
         posts: {
-            1: {
-                id: 1,
-                authorId: 1,
-                body: 'sample text'
-            },
-    
-            2: {
-                id: 2,
-                authorId:1,
-                body: 'sample text'
-            }
+              1: {
+                  id: 1,
+                  authorId: 1,
+                  profileUserId: 1,
+                  body: 'post-body',
+                  photoSrc: 'photo-source-url',
+                  likes: []
+              },   
+              2: {
+                  id: 2,
+                  authorId:1,
+                  profileUserId: 2,
+                  body: 'post-body',
+                  photoSrc: 'photo-source-url',
+                  likes: []
+              }
         },
         comments: {
-            1: {
-                id: 1,
-                authorId: 1,
-                postId: 1, 
-                parentCommentId: undefined,
-                body: 'sample text'
-            },
-    
-            2: {
-                id: 2,
-                authorId: 2,
-                postId: 2,
-                parentCommentId: 1,
-                body: 'sample text'
-            }
+              1: {
+                   id: 1,
+                   authorId: 1,
+                   postId: 1, 
+                   body: 'comment-body',
+                   likes: [],
+              },
+              2: {
+                   id: 2,
+                   authorId: 2,
+                   postId: 2,
+                   body: 'comment-body',
+                   likes: [],
+              }
+        },
+        friendships: {
+              1: {
+                   id: 1,
+                   friendId: 1,
+                   userId: 2
+              },
+              2: {
+                   id: 2,
+                   friendId: 2,
+                   userId: 3
+              }
+        },
+        likes: {
+              1: {
+                   id: 1,
+                   likeableId: 1,
+                   likeableType: "Post", 
+                   likerId: 1
+              },
+              2: {
+                   id: 2,
+                   likeableId: 1,
+                   likeableType: "Comment, 
+                   likerId: 1
+              }
         }
     },
     session: { currentUserId: 1 },
     errors: {
-        login: ["Invalid email or password."],
-        create: ["Email has already been taken."],
-        post: ["Missing body"],
-        comment: ["Missing body"]
+        email: ["Email is invalid."]
     },
     ui: {
-        loading: true/false,
-        modal: null
+        modal: "sign-up"
     }
 }
 
